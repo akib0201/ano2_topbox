@@ -1,0 +1,132 @@
+#ifndef __SYS_DEFAULT_PARAMS_H
+#define __SYS_DEFAULT_PARAMS_H
+
+// hypoxic screen setpoint
+#define HYPOXIC_OXYGEN_DEF_SP   (2.5)		
+#define HYPOXIC_PRESSURE_DEF_SP (0.6)			
+#define HYPOXIC_TEMPERATURE_DEF_SP      (25.0)		
+#define HYPOXIC_HUMIDITY_DEF_SP (45)
+#define HYPOXIC_CO2_DEF_SP (2.0)
+
+	
+// hypoxic cycle screen setpoint
+#define HYPOXIC_CYCLE_OXYGEN_DEF_SP1    (15)
+#define HYPOXIC_CYCLE_PRESSURE_DEF_SP1  (5)
+#define HYPOXIC_CYCLE_TEMPERATURE_DEF_SP1       (25.0)
+#define HYPOXIC_CYCLE_HUM_DEF_SP1       (55.0)
+#define HYPOXIC_CYCLE_CO2_DEF_SP1       (2.5)
+#define HYPOXIC_CYCLE_HOUR_DEF_SP1      (0)
+#define HYPOXIC_CYCLE_MIN_DEF_SP1       (5)
+#define HYPOXIC_CYCLE_SEC_DEF_SP1       (0)
+
+#define HYPOXIC_CYCLE_OXYGEN_DEF_SP2    (10)
+#define HYPOXIC_CYCLE_PRESSURE_DEF_SP2  (4)
+#define HYPOXIC_CYCLE_TEMPERATURE_DEF_SP2       (25.0)
+#define HYPOXIC_CYCLE_HUM_DEF_SP2       (55.0)
+#define HYPOXIC_CYCLE_CO2_DEF_SP2       (2.6)
+#define HYPOXIC_CYCLE_HOUR_DEF_SP2      (0)
+#define HYPOXIC_CYCLE_MIN_DEF_SP2       (4)
+#define HYPOXIC_CYCLE_SEC_DEF_SP2       (0)
+
+#define HYPOXIC_CYCLE_OXYGEN_DEF_SP3    (5)
+#define HYPOXIC_CYCLE_PRESSURE_DEF_SP3  (3)
+#define HYPOXIC_CYCLE_TEMPERATURE_DEF_SP3       (25.0)
+#define HYPOXIC_CYCLE_HUM_DEF_SP3       (55.0)
+#define HYPOXIC_CYCLE_CO2_DEF_SP3       (2.7)
+#define HYPOXIC_CYCLE_HOUR_DEF_SP3      (0)
+#define HYPOXIC_CYCLE_MIN_DEF_SP3       (3)
+#define HYPOXIC_CYCLE_SEC_DEF_SP3       (0)
+
+#define HYPOXIC_CYCLE_OXYGEN_DEF_SP4    (3)
+#define HYPOXIC_CYCLE_PRESSURE_DEF_SP4  (2)
+#define HYPOXIC_CYCLE_TEMPERATURE_DEF_SP4       (25.0)
+#define HYPOXIC_CYCLE_HUM_DEF_SP4       (55.0)
+#define HYPOXIC_CYCLE_CO2_DEF_SP4       (2.8)
+#define HYPOXIC_CYCLE_HOUR_DEF_SP4      (0)
+#define HYPOXIC_CYCLE_MIN_DEF_SP4       (1)
+#define HYPOXIC_CYCLE_SEC_DEF_SP4       (0)
+
+#define HYPOXIC_CYCLE_OXYGEN_DEF_SP5    (1)
+#define HYPOXIC_CYCLE_PRESSURE_DEF_SP5  (1)
+#define HYPOXIC_CYCLE_TEMPERATURE_DEF_SP5       (25.0)
+#define HYPOXIC_CYCLE_HUM_DEF_SP5       (55.0)
+#define HYPOXIC_CYCLE_CO2_DEF_SP5       (2.9)
+#define HYPOXIC_CYCLE_HOUR_DEF_SP5      (0)
+#define HYPOXIC_CYCLE_MIN_DEF_SP5       (0)
+#define HYPOXIC_CYCLE_SEC_DEF_SP5       (0)
+
+//calibration default values
+#define CALIB_OXYGEN_DEF        (1)
+#define CALIB_PRESSURE_DEF        (1)
+#define CALIB_TEMPERATURE_DEF        (1)
+#define CALIB_HUMIDITY_DEF        (1)
+#define CALIB_O2_LINE_PRESSURE_DEF        (1)
+#define CALIB_O2_LINE_PRESSURE_DEF        (1)
+
+// system settings default value
+#define SYS_O2_LINE_PRSR_FULL_VAL_DEF   (200)
+#define SYS_O2_LINE_PRSR_EMPTY_VAL_DEF          (100)
+#define SYS_O2_LINE_PRSR_WARNING_VAL_DEF                (120)
+#define SYS_N2_LINE_PRSR_FULL_VAL_DEF           SYS_O2_LINE_PRSR_FULL_VAL_DEF
+#define SYS_N2_LINE_PRSR_EMPTY_VAL_DEF          SYS_O2_LINE_PRSR_EMPTY_VAL_DEF
+#define SYS_N2_LINE_PRSR_WARNING_VAL_DEF        SYS_O2_LINE_PRSR_WARNING_VAL_DEF
+#define SYS_INTERLOCK_PURGE_TIME_DEF    (60)
+#define SYS_OXYGEN_CONTROL_THRESHOLD_DEF        (0.3)
+#define SYS_PRESSURE_CONTROL_THRESHOLD_DEF      (0.03)
+#define SYS_TEMPERATURE_CONTROL_THRESHOLD_DEF   (0.5)
+#define SYS_HUMIDITY_CONTROL_THRESHOLD_DEF   (1)   
+#define SYS_LOG_INTERVAL_IN_MINUTES     (1)
+
+
+
+// controller default params
+#define O2_TIME_P_FACTOR					(1*1000)
+#define O2_VALVE_MIN_ON_TIME_MS				(1*1000)		// 1 second
+#define O2_VALVE_MAX_ON_TIME_MS				(10*1000)		// 10 seconds
+#define O2_VALVE_OFF_TIME_MS				(10*1000)		// 20 seconds
+#define O2_VALVE_MAIN_PURGE_OFF_TIME_MS		(10*1000) 
+
+#define MAIN_PURGE_O2_VALVE_OFF_TIME_MS         (3*1000)
+#define MAIN_PURGE_N2_VALVE_OFF_TIME_MS         (3*1000)
+#define MAIN_PURGE_PRSR_REL_VALVE_OFF_TIME_MS   (3*1000)
+#define MAIN_PURGE_PRSR_N2_VALVE_OFF_TIME_MS    (20*1000)
+#define MAIN_PURGE_CO2_VALVE_OFF_TIME_MS         (8*1000)
+
+#define N2_TIME_P_FACTOR					(1*1000)
+#define N2_VALVE_MIN_ON_TIME_MS				(1*1000)
+#define N2_VALVE_MAX_ON_TIME_MS				(10*1000)
+#define N2_VALVE_OFF_TIME_MS				(10*1000)
+#define N2_VALVE_MAIN_PURGE_OFF_TIME_MS		(10*1000)
+
+//#define N2_TIME_PRESSURE_FACTOR				(5*1000)
+#define N2_TIME_PRESSURE_FACTOR				(7*1000)       //3Aug changes
+
+#define PRSR_TIME_P_FACTOR						(1*1000)
+#define PRSR_REL_VALVE_MIN_ON_TIME_MS			(1*100)
+#define PRSR_REL_VALVE_MAX_ON_TIME_MS		(500)
+
+#define CO2_TIME_P_FACTOR                   (1*1000)
+
+#define PRSR_REL_VALVE_OFF_TIME_MS				(7*1000)
+
+#define PRSR_REL_VALVE_MAIN_PURGE_OFF_TIME_MS	(10*1000)
+
+
+// CHAMBER pressure valve on off time
+#define PRSR_N2_VALVE_MIN_ON_TIME_MS				(1*200)
+//#define PRSR_N2_VALVE_MAX_ON_TIME_MS				(3*1000)       
+#define PRSR_N2_VALVE_MAX_ON_TIME_MS				(5*1000)       //3Aug changes
+//#define PRSR_N2_VALVE_OFF_TIME_MS				    (60*1000)   
+#define PRSR_N2_VALVE_OFF_TIME_MS				    (5*1000)   //3Aug changes
+
+#define CO2_VALVE_MIN_ON_TIME_MS				(1*1000)
+#define CO2_VALVE_MAX_ON_TIME_MS				(3*1000)
+#define CO2_VALVE_OFF_TIME_MS				    (20*1000)
+
+#define O2_NEAR_ACHIEVE_DIFFERENCE              (1.5)
+
+
+#define HCSV_MAX_HOUR		24
+#define HCSV_MAX_MIN		59
+
+#endif

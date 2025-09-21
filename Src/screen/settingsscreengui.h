@@ -1,0 +1,94 @@
+#ifndef __SETTINGSSCREENGUI_H
+#define __SETTINGSSCREENGUI_H
+
+#define SETTING_SCREEN_BG_COLOR 0xFFFF
+
+#define SETTING_LBL_FG_COLOR	0x101E	
+
+#define SETTING_W	192
+#define SETTING_H	45
+#define SETTING_X	293
+#define SETTING_Y	27
+
+#define DATE_TIME_TXT_FG_COLOR		0xFFFF
+#define DATE_TIME_TXT_BG_COLOR		0x05bf
+
+#define DATE_TIME_BACK_IMG_X			52
+#define DATE_TIME_BACK_IMG_Y			108
+#define DATE_TIME_BACK_IMG_W			150
+#define DATE_TIME_BACK_IMG_H			200
+
+#define DATE_TIME_IMG_X			80
+#define DATE_TIME_IMG_Y			131
+#define DATE_TIME_IMG_W			94
+#define DATE_TIME_IMG_H			94
+
+#define DATE_TIME_TEXT_X			56
+#define DATE_TIME_TEXT_Y			240
+#define DATE_TIME_TEXT_W			141
+#define DATE_TIME_TEXT_H			46
+
+
+#define TEST_TXT_FG_COLOR		0xFFFF
+#define TEST_TXT_BG_COLOR		0x05bf
+
+#define TEST_BACK_IMG_X			233
+#define TEST_BACK_IMG_Y			108
+#define TEST_BACK_IMG_W			150
+#define TEST_BACK_IMG_H			200
+
+#define TEST_IMG_X			261
+#define TEST_IMG_Y			123
+#define TEST_IMG_W			94
+#define TEST_IMG_H			94
+
+#define TEST_TEXT_X		238
+#define TEST_TEXT_Y		240
+#define TEST_TEXT_W		141
+#define TEST_TEXT_H		46
+
+
+#define CALIBRATION_TXT_FG_COLOR		0xFFFF
+#define CALIBRATION_TXT_BG_COLOR		0x05bf
+
+#define CALIBRATION_BACK_IMG_X			413
+#define CALIBRATION_BACK_IMG_Y			108
+#define CALIBRATION_BACK_IMG_W			150
+#define CALIBRATION_BACK_IMG_H			200
+
+#define CALIBRATION_IMG_X			441
+#define CALIBRATION_IMG_Y			129
+#define CALIBRATION_IMG_W			94
+#define CALIBRATION_IMG_H			94
+
+#define CALIBRATION_TEXT_X			418
+#define CALIBRATION_TEXT_Y			240
+#define CALIBRATION_TEXT_W			141
+#define CALIBRATION_TEXT_H			46
+
+
+#define SYSTEM_TXT_FG_COLOR		0xFFFF
+#define SYSTEM_TXT_BG_COLOR		0x05bf
+
+#define SYSTEM_BACK_IMG_X		596
+#define SYSTEM_BACK_IMG_Y		108
+#define SYSTEM_BACK_IMG_W		150
+#define SYSTEM_BACK_IMG_H		200
+
+#define SYSTEM_IMG_X			624
+#define SYSTEM_IMG_Y			123
+#define SYSTEM_IMG_W			94
+#define SYSTEM_IMG_H			94
+
+#define SYSTEM_TEXT_X			601
+#define SYSTEM_TEXT_Y			240
+#define SYSTEM_TEXT_W			141
+#define SYSTEM_TEXT_H			46
+
+#define BACK_ICON_X					654
+#define BACK_ICON_Y					353
+#define BACK_ICON_W					100
+#define BACK_ICON_H					100
+
+
+#endif

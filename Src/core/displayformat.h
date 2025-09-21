@@ -1,0 +1,16 @@
+#ifndef __DISPLAYFORMAT_H
+#define __DISPLAYFORMAT_H
+
+#define TEMPERATURE_STRING_FORMAT		"%4.1f"
+#define OXYGEN_STRING_FORMAT		    "%4.1f"
+#define HUMIDITY_STRING_FORMAT		    "%02d"
+#define CO2_STRING_FORMAT             "%4.1f"
+#define PRESSURE_STRING_FORMAT		    "%4.2f"
+#define LINE_PRSR_STRING_FORMAT			"%5.1f"
+
+#define TEMPERATURE_SET_POINT_STRING_FORMAT   "%4.1f C"
+#define OXYGEN_SETPOINT_STRING_FORMAT         "%4.1f %%"
+#define PRESSURE_SETPOINT_STRING_FOMAT        "%4.2fPsi"
+#define HUMIDITY_SETPOINT_STRING_FORMAT       "%02d"
+#define CO2_SETPOINT_STRING_FORMAT            "%4.1f %%"
+#endif

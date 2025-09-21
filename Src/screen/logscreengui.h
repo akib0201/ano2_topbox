@@ -1,0 +1,104 @@
+#ifndef __LOG_SCREEN_GUI_H
+#define __LOG_SCREEN_GUI_H
+
+#define LOG_SCREEN_BG_COLOR	0xFFFF	
+
+
+#define LOG_LBL_BG_COLOR 	WHITE
+#define LOG_LBL_FG_COLOR	0x101E	
+
+//#define LOG_LBL_FG_COLOR	WHITE
+
+#define LOG_LBL_X		50
+#define LOG_LBL_Y		10
+#define LOG_LBL_W		700
+#define LOG_LBL_H		45
+
+
+#define LOG_SAVE_IMG_X	180
+#define LOG_SAVE_IMG_Y	410
+#define LOG_SAVE_IMG_W	140
+#define LOG_SAVE_IMG_H	50
+
+#define LOG_CLEAR_X     350
+#define LOG_CLEAR_Y     410
+#define LOG_CLEAR_W     140
+#define LOG_CLEAR_H     50
+
+#define LOG_CANCEL_IMG_X	520
+#define LOG_CANCEL_IMG_Y	410
+#define LOG_CANCEL_IMG_W	140
+#define LOG_CANCEL_IMG_H	50
+
+#define TABLE_NUM_ROWS		8
+#define TABLE_NUM_COLS		5
+#define TABLE_X				40
+#define TABLE_Y				60
+#define TABLE_W				650
+#define TABLE_H				340
+
+#define TABLE_COL_1_W		(190)
+#define TABLE_ICON_W		((TABLE_W - TABLE_COL_1_W)/(TABLE_NUM_COLS - 1))
+#define TABLE_ICON_H		(TABLE_H/TABLE_NUM_ROWS)
+#define TABLE_LINE_COLOR	BLACK
+#define TABLE_BG_COLOR		WHITE
+#define TABLE_HEADING_COLOR	0x101E
+
+#define UP_ARROW_X			(TABLE_X+TABLE_W+20)
+#define UP_ARROW_Y			(TABLE_Y)
+#define UP_ARROW_W			55
+#define UP_ARROW_H			55
+
+#define DOWN_ARROW_X		UP_ARROW_X
+#define DOWN_ARROW_Y		(UP_ARROW_Y + TABLE_H - UP_ARROW_H)
+#define DOWN_ARROW_W		55
+#define DOWN_ARROW_H		55
+
+#define SCROLL_RECT_X		UP_ARROW_X
+#define SCROLL_RECT_Y		(UP_ARROW_Y + UP_ARROW_H)
+#define SCROLL_RECT_W		UP_ARROW_W-1
+#define SCROLL_RECT_H		(TABLE_H - UP_ARROW_H - DOWN_ARROW_H)
+
+#define NAVIGATION_RECT_X	(SCROLL_RECT_X+2)
+#define NAVIGATION_RECT_W	(SCROLL_RECT_W - 3)
+
+#define NAV_RECT_BG_COLOR	BLACK
+#define MIN_NAV_HEIGHT		2
+
+
+#define LOG_STATUS_MSG_X			0
+#define LOG_STATUS_MSG_Y		150
+#define LOG_STATUS_MSG_W		800
+#define LOG_STATUS_MSG_H		45
+
+
+#define LOG_PRG_OUTER_RECT_X    50
+#define LOG_PRG_OUTER_RECT_Y    250
+#define LOG_PRG_OUTER_RECT_W    700
+#define LOG_PRG_OUTER_RECT_H    25
+
+#define LOG_PRG_BAR_X           (LOG_PRG_OUTER_RECT_X+2)
+#define LOG_PRG_BAR_Y           (LOG_PRG_OUTER_RECT_Y+2)
+#define LOG_PRG_BAR_W           (LOG_PRG_OUTER_RECT_W - 4)
+#define LOG_PRG_BAR_H           (LOG_PRG_OUTER_RECT_H - 4)
+#define LOG_PRG_BAR_COLOR       0x101E
+
+#define LOG_CLEAR_CONFIRM_MSG_X   0
+#define LOG_CLEAR_CONFIRM_MSG_Y   150
+#define LOG_CLEAR_CONFIRM_MSG_W   800
+#define LOG_CLEAR_CONFIRM_MSG_H   45
+
+#define LOG_CLEAR_CONFIRM_MSG_X_2 0
+#define LOG_CLEAR_CONFIRM_MSG_Y_2 220
+
+#define LOG_CLEAR_YES_X   200
+#define LOG_CLEAR_YES_Y   320
+#define LOG_CLEAR_YES_W   140
+#define LOG_CLEAR_YES_H   50
+
+#define LOG_CLEAR_NO_X   460
+#define LOG_CLEAR_NO_Y   320
+#define LOG_CLEAR_NO_W   140
+#define LOG_CLEAR_NO_H   50
+
+#endif

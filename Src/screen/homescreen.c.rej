@@ -1,0 +1,18 @@
+diff a/Src/screen/homescreen.c b/Src/screen/homescreen.c	(rejected hunks)
+@@ -9,6 +9,7 @@
+ #include "homescreen.h"
+ #include "settingsscreen.h"
+ #include "date_time_screen.h"
++#include "hypoxiccycle.h"
+ 
+ void btn1Pressed(void)
+ {    
+@@ -34,6 +35,8 @@
+     DrawRectangle(BUTTON_2_X, BUTTON_2_Y,BUTTON_2_W,BUTTON_2_H,5);
+     SetColor(BTN_LBL_BG_COLOR,BTN_LBL_FG_COLOR);
+     DrawRectangle(BUTTON_2_X, BUTTON_2_Y,BUTTON_2_W,BUTTON_2_H,1);
++    DisableDateTimeInScreen();
++    ShowWindow(&hypoxicCycleWindow);
+ }
+ void btn3Pressed(void)
+ {    
